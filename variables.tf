@@ -41,6 +41,8 @@ variable "repo_config" {
     branch_file_enabled = optional(bool, false)
     branch_file         = optional(string, ".branch")
 
+    update_files = optional(bool, true)
+
     branches = optional(map(object({
       branch_protection_enabled = optional(bool, true)
 

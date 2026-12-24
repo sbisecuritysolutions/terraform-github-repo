@@ -11,7 +11,7 @@ Requires a personal [token](https://github.com/settings/tokens) with the followi
 
 In addition to standard GitHub features, this module also supports:
 - Managing [branch files](https://github.com/marketplace/actions/pull-request-target-branch-check)
-- Managing any files in the repo, e.g. workflows for GitHub Action
+- Managing any files in the repo, e.g. workflows for GitHub Action. With `update_files = false`, the files stay as they are on GitHub: they are neither updated nor added, but files removed from the configuration are still deleted
 
 ## How to run
 
